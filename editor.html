@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Редактор квеста</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <header class="editor-header">
+    <h1>🎪 Редактор квеста</h1>
+    <div class="editor-actions">
+      <a href="index.html" target="_blank" class="btn">▶ Открыть сайт</a>
+      <button id="saveBtn" class="btn btn-primary">💾 Сохранить</button>
+      <button id="downloadBtn" class="btn">⬇ Скачать content.js</button>
+      <label class="btn">📤 Загрузить content.js
+        <input type="file" id="uploadInput" hidden accept=".js,.json">
+      </label>
+      <button id="resetBtn" class="btn btn-danger">♻ Сброс</button>
+    </div>
+  </header>
+  <main class="editor-main">
+    <aside class="editor-sidebar">
+      <h3>Сцены</h3>
+      <nav id="sceneNav"></nav>
+    </aside>
+    <section class="editor-content" id="editorContent"></section>
+  </main>
+  <div id="toast"></div>
+  <script src="content.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>
