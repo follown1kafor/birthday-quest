@@ -223,7 +223,7 @@ window.QUEST_CONTENT = {
   },
   "music": {
     "enabled": true,
-    "src": "assets/audio/1797443496817_fu5m_Valerijj_Leontev_-_Konchajjte_devochki_64333954.mp3",
+    "src": "assets/audio/music.mp3",
     "volume": 0.55,
     "loop": true,
     "useSynthFallback": true
